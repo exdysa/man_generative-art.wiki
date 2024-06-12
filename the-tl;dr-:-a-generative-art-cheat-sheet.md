@@ -35,7 +35,7 @@ AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
                                             pixel areas : sd = 512x512, xl = 1024x1024, etc
                                             other times? :shrug:
     taesd/taesdxl   speed & proofing        fast but lossy, good for 'sketching')
-    fp16            sometimes helps speed   essential for low ram users
+    fp16            sometimes helps speed   essential for low ram users, can sometimes break vae
     lcm lora        speed                   fast, strict (ddim+sgm uniform, tcd scheduler ++quality)
     PCM LORAS       speed                   faster, strict ddim/euler simple/sgm/ddm_uniform
 

@@ -1,6 +1,6 @@
 arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdysa/man_generative-art/wiki/the-tl;dr-:-a-generative-art-cheat-sheet)
+Sources that I may or may not have read yet (Open in new tabs if you want to chain read)
 
-Sources that I may or may not have read yet:
 
 ***
 > The Fundamentals, the Context and the Impact of our work on the world:

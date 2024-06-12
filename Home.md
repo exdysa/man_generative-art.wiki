@@ -21,6 +21,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2206.00927 DPM Solver](https://arxiv.org/abs/2206.00927)
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
 > * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
+> * [https://arxiv.org/abs/2103.00020 Natural Language Supervision training](https://arxiv.org/abs/2103.00020)
 > * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)

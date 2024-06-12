@@ -1,6 +1,8 @@
 
 AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
+spurious claims as of 6/11/24
+
 ```    THINGS WITH BIG EFFECT
 
                     A SIMPLE DESCRIPTION    MORE TECHNICAL DESCRIPTION      
@@ -8,12 +10,10 @@ AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
     lora            prioritize attributes   attention weight modification 
     hypernetwork    add attributes          attention network addition
     embedding       add new keywords        textual inversion
-
     prompt          idea for the image      content to be denoised from the latent
     cfg             contrast/blur           prompt guidance (1 - looser / stricter + 16...n)
     dimensions      composition/proportions pixel count/arrangement
     latent          smol space              scaling space where noise gets manipulated
-
     seed            most aspects changes    randomness/reproducibility
     sampler         most aspects changes    method of interpreting image from noise
     scheduler       balance accuracy/speed  speed and scale of noise prediction

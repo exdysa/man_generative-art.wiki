@@ -20,6 +20,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * Restoration
 > * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
 > * [https://arxiv.org/abs/2108.10257 SwinIR](https://arxiv.org/abs/2108.10257)
+> * [https://arxiv.org/abs/2401.13627 SUPIR](https://arxiv.org/abs/2401.13627)
 
 > * Optimizations
 > * [https://arxiv.org/abs/2106.04560 ViT Scaling](https://arxiv.org/abs/2106.04560)

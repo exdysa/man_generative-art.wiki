@@ -63,7 +63,8 @@ dpm++ 2sa       (-converge)     x2      +quality                                
 dpm2 ancestral  (-converge)     x2      add karras?     >30                     diversity
 dpm++ 3m sde    (-converge)     x2      +q(karras/expo) 30-60   cfg flux        diversity
 dpm adaptive    (++converge)    x4      -quality        N/A,    ultra slow  
-ddpm                                                    high    obsolete        quality```
+ddpm                                                    high    obsolete        quality
+```
 
 Sources:
 https://stable-diffusion-art.com/samplers/

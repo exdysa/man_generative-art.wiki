@@ -5,6 +5,8 @@ Sources that I may or may not have read yet:
 ***
 > The Fundamentals, the Context and the Impact of our work on the world:
 > * [https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning](https://arxiv.org/abs/1910.09700)
+> * [https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity](https://arxiv.org/abs/2208.11695)
+> * [https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence](https://arxiv.org/abs/1912.11945)
 > * [All of these links are incredible tbh](https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A)
 >
 > Basics

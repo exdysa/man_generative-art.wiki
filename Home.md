@@ -44,6 +44,8 @@ BASICS
 > * [https://arxiv.org/abs/2307.01952 SDXL](https://arxiv.org/abs/2307.01952)
 > * [https://arxiv.org/abs/2402.13929 SDXL Lightning](https://arxiv.org/abs/2402.13929)
 > * [https://arxiv.org/abs/2401.02677 Segmind SSD-1V & Vega](https://arxiv.org/abs/2401.02677)
+> * [https://arxiv.org/abs/2310.00426 Pixart-α](https://arxiv.org/abs/2310.00426)
+> * [https://arxiv.org/abs/2401.05252 Pixart-δ](https://arxiv.org/abs/2401.05252)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
 > * [https://arxiv.org/abs/2108.01073 SDEdit](https://arxiv.org/abs/2108.01073)

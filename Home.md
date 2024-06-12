@@ -5,15 +5,25 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 >
 > Sources that I may or may not have read yet (Open in new tabs if you want to chain read)
 
+- [The Fundamentals: Context and Impact](#fun)
+- [Basics](#basics)  
+- [Restoration](#resto) 
+- [Optimizations](#opt)
+- [Older and Semi-related](#etc) 
 
 ***
-> The Fundamentals, the Context and the Impact of our work on the world:
+<a name="fun"/>
+THE FUNDAMENTALS, THE CONTEXT, AND THE IMPACT OF OUR WORK ON THE WORLD
+
 > * [https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning](https://arxiv.org/abs/1910.09700)
 > * [https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity](https://arxiv.org/abs/2208.11695)
 > * [https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence](https://arxiv.org/abs/1912.11945)
 > * [All of these links are incredible tbh](https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A)
 > 
-> Basics
+
+<a name="basics"/>
+BASICS
+
 > * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)
 > * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)
 > * [https://arxiv.org/abs/2010.02502 DDIM](https://arxiv.org/abs/2010.02502)
@@ -36,12 +46,16 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
 
-> * Restoration
+<a name="resto"/>
+RESTORATION
+
 > * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
 > * [https://arxiv.org/abs/2108.10257 SwinIR](https://arxiv.org/abs/2108.10257)
 > * [https://arxiv.org/abs/2401.13627 SUPIR](https://arxiv.org/abs/2401.13627)
 
-> * Optimizations
+<a name="opt"/>
+OPTIMIZATIONS
+
 > * [https://arxiv.org/abs/2106.04560 ViT Scaling](https://arxiv.org/abs/2106.04560)
 > * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)
 > * [https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512)
@@ -56,7 +70,10 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
 > * [https://arxiv.org/abs/2102.09672 DDPM optimizing](https://arxiv.org/abs/2102.09672)
 
-older and semi reliated
+
+<a name="etc"/>
+older and semi related
+
 > * [https://arxiv.org/abs/1806.02658 Super resolution particulars](https://arxiv.org/abs/1806.02658)
 > * [https://arxiv.org/abs/2303.13439 Pix2Pix vid gen](https://arxiv.org/abs/2303.13439)
 > * [https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock](https://arxiv.org/abs/1810.12890)

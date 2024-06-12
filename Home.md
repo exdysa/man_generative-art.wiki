@@ -3,16 +3,35 @@ arxiv linkdump
 ***
 
 > Sources that I may or may not have read yet:
+>
+> Basics
+> * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)
+> * [https://arxiv.org/abs/2010.02502](https://arxiv.org/abs/2010.02502)
+> * [https://arxiv.org/abs/2206.00927 DPM Solver](https://arxiv.org/abs/2206.00927)
+> * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
+> * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
 > * [https://arxiv.org/abs/2106.04560 ViT Models](https://arxiv.org/abs/2106.04560)
-> * [https://arxiv.org/abs/2305.08891 ZSNR](https://arxiv.org/abs/2305.08891)
+> * Restoration
+> * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
+
+> * Optimizations
+> * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
+> * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
+> * [https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise](https://arxiv.org/abs/2305.08891)
 > * [https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
 > * [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137)
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
 
-> * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
+> * [https://arxiv.org/abs/2205.11487 T5 encoding](https://arxiv.org/abs/2205.11487)
+
+older stuff
+> * [https://arxiv.org/abs/1711.10485](https://arxiv.org/abs/1711.10485)
+> * [https://arxiv.org/abs/2105.05233](https://arxiv.org/abs/2105.05233)
+> * [https://arxiv.org/abs/1811.11718](https://arxiv.org/abs/1811.11718)
+> * [https://arxiv.org/abs/1910.04867 VTAB benchmark](https://arxiv.org/abs/1910.04867)
+> * [https://arxiv.org/abs/1611.07004 pix2pix](https://arxiv.org/abs/1611.07004)
 
 > * https://stable-diffusion-art.com/samplers/
 > * https://blog.segmind.com/segmind-vega-2/
 
-> * [https://arxiv.org/abs/1910.04867 VTAB benchmark](https://arxiv.org/abs/1910.04867)
 

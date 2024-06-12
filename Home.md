@@ -18,6 +18,7 @@ arxiv linkdump
 
 > * Optimizations
 > * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)
+> * [https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512)
 > * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
 > * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
 > * [https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise](https://arxiv.org/abs/2305.08891)
@@ -28,6 +29,7 @@ arxiv linkdump
 > * [https://arxiv.org/abs/2205.11487 T5 encoding](https://arxiv.org/abs/2205.11487)
 
 older stuff
+> * [https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock](https://arxiv.org/abs/1810.12890)
 > * [https://arxiv.org/abs/1603.09382 stochastic training](https://arxiv.org/abs/1603.09382)
 > * [https://arxiv.org/abs/1711.10485](https://arxiv.org/abs/1711.10485)
 > * [https://arxiv.org/abs/2105.05233](https://arxiv.org/abs/2105.05233)

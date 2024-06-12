@@ -18,6 +18,7 @@ Sources that I may or may not have read yet:
 > * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
+> * [https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers](https://arxiv.org/abs/2211.01324)
 > * [https://arxiv.org/abs/2307.01952 SDXL](https://arxiv.org/abs/2307.01952)
 > * [https://arxiv.org/abs/2402.13929 SDXL Lightning](https://arxiv.org/abs/2402.13929)
 > * [https://arxiv.org/abs/2401.02677 Segmind SSD-1V & Vega](https://arxiv.org/abs/2401.02677)

@@ -49,6 +49,7 @@ BASICS
 > * [https://arxiv.org/abs/2108.01073 SDEdit](https://arxiv.org/abs/2108.01073)
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
+
 [top](#top)
 
 <a name="resto"/>
@@ -75,6 +76,7 @@ OPTIMIZATIONS
 > * [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137)
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
 > * [https://arxiv.org/abs/2102.09672 DDPM optimizing](https://arxiv.org/abs/2102.09672)
+
 [top](#top)
 
 <a name="etc"/>
@@ -91,5 +93,6 @@ older and semi related/non-arxiv useful
 > * [https://arxiv.org/abs/1611.07004 pix2pix](https://arxiv.org/abs/1611.07004)
 > * https://stable-diffusion-art.com/samplers/
 > * https://blog.segmind.com/segmind-vega-2/
+
 [top](#top)
 

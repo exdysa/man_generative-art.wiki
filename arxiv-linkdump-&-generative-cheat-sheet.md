@@ -1,7 +1,7 @@
 
-AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
+> AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
-spurious claims as of 6/11/24
+> spurious claims as of 6/11/24
 
 ```    THINGS WITH BIG EFFECT
 
@@ -66,11 +66,13 @@ dpm adaptive    (++converge)    x4      -quality        N/A,    ultra slow
 ddpm                                                    high    obsolete        quality
 ```
 
-Sources:
-https://stable-diffusion-art.com/samplers/
-https://blog.segmind.com/segmind-vega-2/
-[https://arxiv.org/abs/2305.08891 ZSNR](https://arxiv.org/abs/2305.08891)
-[https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
-[https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137 
-[https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
+***
+
+> Sources:
+> https://stable-diffusion-art.com/samplers/
+> https://blog.segmind.com/segmind-vega-2/
+> [https://arxiv.org/abs/2305.08891 ZSNR](https://arxiv.org/abs/2305.08891)
+> [https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
+> [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137 
+> [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
 

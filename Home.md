@@ -7,6 +7,7 @@ arxiv linkdump
 > Basics
 > * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)
 > * [https://arxiv.org/abs/2010.02502](https://arxiv.org/abs/2010.02502)
+> * [https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)
 > * [https://arxiv.org/abs/2206.00927 DPM Solver](https://arxiv.org/abs/2206.00927)
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
 > * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
@@ -20,6 +21,7 @@ arxiv linkdump
 > * Optimizations
 > * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)
 > * [https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512)
+> * [https://arxiv.org/abs/2105.14080 adaptive SDE](https://arxiv.org/abs/2105.14080)
 > * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
 > * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
 > * [https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise](https://arxiv.org/abs/2305.08891)

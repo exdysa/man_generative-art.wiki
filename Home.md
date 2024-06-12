@@ -11,10 +11,13 @@ arxiv linkdump
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
 > * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
 > * [https://arxiv.org/abs/2106.04560 ViT Models](https://arxiv.org/abs/2106.04560)
+> * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
+
 > * Restoration
 > * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
 
 > * Optimizations
+> * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)
 > * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
 > * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
 > * [https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise](https://arxiv.org/abs/2305.08891)

@@ -1,7 +1,7 @@
 
 AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
-> spurious claims made as of 6/11/24. Correct me in DMs or put me on blast in ComfyUI channel on Matrix.
+> spurious claims made as of 6/11/24. I do hope to gather more knowledge than this. feel free to correct me in DMs or put me on blast in ComfyUI channel on Matrix.
 
 ***
 

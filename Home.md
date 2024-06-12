@@ -1,4 +1,4 @@
-arxiv linkdump and the generative art cheatsheet
+arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdysa/man_generative-art/wiki/the-tl;dr-:-a-generative-art-cheat-sheet)
 
 ***
 

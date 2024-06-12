@@ -15,6 +15,7 @@ arxiv linkdump
 
 > * Restoration
 > * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
+> * [https://arxiv.org/abs/2108.10257 SwinIR](https://arxiv.org/abs/2108.10257)
 
 > * Optimizations
 > * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)

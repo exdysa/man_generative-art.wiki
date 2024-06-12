@@ -28,6 +28,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512)
 > * [https://arxiv.org/abs/2105.14080 adaptive SDE](https://arxiv.org/abs/2105.14080)
 > * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
+> * [https://arxiv.org/abs/1711.07837 UnFlow unsupervised training](https://arxiv.org/abs/1711.07837)
 > * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
 > * [https://arxiv.org/abs/2309.11497 FreeU](https://arxiv.org/abs/2309.11497)
 > * [https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise](https://arxiv.org/abs/2305.08891)

@@ -26,8 +26,8 @@ AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
                     DESCRIPTION             OPINION
     clipskip        aesthetic/base function effect depends on preference & checkpoint training
-    text g (xl)     natural language prompt the sd 2.1 interpreter, more fluid
-    text l (xl)     tags, comma separated   the sd 1.5 interpreter, limited
+    text g (xl)     natural language prompt VIT-G, the sd 2.1 interpreter, more fluid
+    text l (xl)     tags, comma separated   VIT-L, the sd 1.5 interpreter, limited
     l+g combined    changes aesthetics      often better vs l+ and g+ different, but not always
     freeu(v2)       general aesthetics      good. mostly chaos or contrast adjustment
                                             b increase / s  decrease) b=stronger
@@ -73,6 +73,7 @@ ddpm                                                    high    obsolete        
 > Sources:
 > https://stable-diffusion-art.com/samplers/
 > https://blog.segmind.com/segmind-vega-2/
+> [https://arxiv.org/abs/2106.04560 ViT Models](https://arxiv.org/abs/2106.04560)
 > [https://arxiv.org/abs/2305.08891 ZSNR](https://arxiv.org/abs/2305.08891)
 > [https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
 > [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137 

@@ -1,7 +1,9 @@
 
-> AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
+AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
-> spurious claims as of 6/11/24
+> spurious claims made as of 6/11/24. Correct me in DMs or put me on blast in ComfyUI channel on Matrix.
+
+***
 
 ```    THINGS WITH BIG EFFECT
 

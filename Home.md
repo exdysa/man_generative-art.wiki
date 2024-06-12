@@ -6,7 +6,7 @@ arxiv linkdump
 >
 > Basics
 > * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)
-> * [https://arxiv.org/abs/2010.02502](https://arxiv.org/abs/2010.02502)
+> * [https://arxiv.org/abs/2010.02502 DDIM](https://arxiv.org/abs/2010.02502)
 > * [https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)
 > * [https://arxiv.org/abs/2206.00927 DPM Solver](https://arxiv.org/abs/2206.00927)
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)

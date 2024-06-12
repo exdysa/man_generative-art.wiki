@@ -11,7 +11,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2206.00927 DPM Solver](https://arxiv.org/abs/2206.00927)
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
 > * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
-> * [https://arxiv.org/abs/2106.04560 ViT Models](https://arxiv.org/abs/2106.04560)
+> * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
@@ -20,17 +20,19 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2108.10257 SwinIR](https://arxiv.org/abs/2108.10257)
 
 > * Optimizations
+> * [https://arxiv.org/abs/2106.04560 ViT Scaling](https://arxiv.org/abs/2106.04560)
 > * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)
 > * [https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512)
 > * [https://arxiv.org/abs/2105.14080 adaptive SDE](https://arxiv.org/abs/2105.14080)
 > * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
 > * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
+> * [https://arxiv.org/abs/2309.11497 FreeU](https://arxiv.org/abs/2309.11497)
 > * [https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise](https://arxiv.org/abs/2305.08891)
 > * [https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
 > * [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137)
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
 
-> * [https://arxiv.org/abs/2205.11487 T5 encoding](https://arxiv.org/abs/2205.11487)
+> * [https://arxiv.org/abs/2205.11487 Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 
 older stuff
 > * [https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock](https://arxiv.org/abs/1810.12890)

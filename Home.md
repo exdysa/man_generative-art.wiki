@@ -28,6 +28,7 @@ arxiv linkdump
 > * [https://arxiv.org/abs/2205.11487 T5 encoding](https://arxiv.org/abs/2205.11487)
 
 older stuff
+> * [https://arxiv.org/abs/1603.09382 stochastic training](https://arxiv.org/abs/1603.09382)
 > * [https://arxiv.org/abs/1711.10485](https://arxiv.org/abs/1711.10485)
 > * [https://arxiv.org/abs/2105.05233](https://arxiv.org/abs/2105.05233)
 > * [https://arxiv.org/abs/1811.11718](https://arxiv.org/abs/1811.11718)

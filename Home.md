@@ -4,6 +4,8 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 
 > Sources that I may or may not have read yet:
 >
+> * [https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning](https://arxiv.org/abs/1910.09700)
+>
 > Basics
 > * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)
 > * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)

@@ -16,6 +16,8 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
+> * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
+> * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
 
 > * Restoration
 > * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
@@ -39,6 +41,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2205.11487 Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 
 older stuff
+> * [https://arxiv.org/abs/1806.02658 Super resolution particulars](https://arxiv.org/abs/1806.02658)
 > * [https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock](https://arxiv.org/abs/1810.12890)
 > * [https://arxiv.org/abs/1603.09382 stochastic depth training](https://arxiv.org/abs/1603.09382)
 > * [https://arxiv.org/abs/1711.10485](https://arxiv.org/abs/1711.10485)

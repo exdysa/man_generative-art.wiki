@@ -37,6 +37,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
 > * [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137)
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
+> & [https://arxiv.org/abs/2102.09672 DDPM optimizing](https://arxiv.org/abs/2102.09672)
 
 > * [https://arxiv.org/abs/2205.11487 Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 

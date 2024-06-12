@@ -1,5 +1,8 @@
 arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdysa/man_generative-art/wiki/the-tl;dr-:-a-generative-art-cheat-sheet)
 
+> An alternative Non-Arxiv link for the bored, ESL, otherwise unable, and of course the empirically significant (though stochastically distributed) population correspondingly exacerbated and prone to somnambulistic lapse, linguistic aversion or exhibiting a global bias towards terminologically squeamish behaviour (yes, this is your acid test)
+> [github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/ Deep Dive into AI with MLX](https://github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/tree/master/deep-dives)
+>
 > Sources that I may or may not have read yet (Open in new tabs if you want to chain read)
 
 
@@ -9,9 +12,6 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity](https://arxiv.org/abs/2208.11695)
 > * [https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence](https://arxiv.org/abs/1912.11945)
 > * [All of these links are incredible tbh](https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A)
->
-> Non-Arxiv reference for the bored and terminologically squeamish
-[> [github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/ Deep Dive into AI with MLX](https://github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/tree/master/deep-dives)
 > 
 > Basics
 > * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)

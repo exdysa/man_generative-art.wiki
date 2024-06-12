@@ -14,9 +14,12 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
+> * [https://arxiv.org/abs/2307.01952 SDXL](https://arxiv.org/abs/2307.01952)
 > * [https://arxiv.org/abs/2402.13929 SDXL Lightning](https://arxiv.org/abs/2402.13929)
+> * [https://arxiv.org/abs/2401.02677 Segmind SSD-1V & Vega](https://arxiv.org/abs/2401.02677)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
+> * [https://arxiv.org/abs/2108.01073 SDEdit](https://arxiv.org/abs/2108.01073)
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
 

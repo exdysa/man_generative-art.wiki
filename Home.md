@@ -22,6 +22,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
 > * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
 > * [https://arxiv.org/abs/2103.00020 Natural Language Supervision training](https://arxiv.org/abs/2103.00020)
+> * [https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 > * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
@@ -53,9 +54,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/2311.05556 LCM-LoRA](https://arxiv.org/abs/2311.05556)
 > * [https://arxiv.org/abs/2311.17137 Intrinsic LoRA](https://arxiv.org/abs/2311.17137)
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
-> & [https://arxiv.org/abs/2102.09672 DDPM optimizing](https://arxiv.org/abs/2102.09672)
-
-> * [https://arxiv.org/abs/2205.11487 Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
+> * [https://arxiv.org/abs/2102.09672 DDPM optimizing](https://arxiv.org/abs/2102.09672)
 
 older and semi reliated
 > * [https://arxiv.org/abs/1806.02658 Super resolution particulars](https://arxiv.org/abs/1806.02658)

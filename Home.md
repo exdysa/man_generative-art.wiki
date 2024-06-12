@@ -49,8 +49,9 @@ Sources that I may or may not have read yet:
 
 > * [https://arxiv.org/abs/2205.11487 Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 
-older stuff
+older and semi reliated
 > * [https://arxiv.org/abs/1806.02658 Super resolution particulars](https://arxiv.org/abs/1806.02658)
+> * [https://arxiv.org/abs/2303.13439 Pix2Pix vid gen](https://arxiv.org/abs/2303.13439)
 > * [https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock](https://arxiv.org/abs/1810.12890)
 > * [https://arxiv.org/abs/1603.09382 stochastic depth training](https://arxiv.org/abs/1603.09382)
 > * [https://arxiv.org/abs/1711.10485](https://arxiv.org/abs/1711.10485)

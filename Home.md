@@ -10,6 +10,9 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > * [https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence](https://arxiv.org/abs/1912.11945)
 > * [All of these links are incredible tbh](https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A)
 >
+> Non-Arxiv reference for the bored and terminologically squeamish
+[> [github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/ Deep Dive into AI with MLX](https://github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/tree/master/deep-dives)
+> 
 > Basics
 > * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)
 > * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)

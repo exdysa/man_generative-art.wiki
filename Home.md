@@ -3,7 +3,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 Sources that I may or may not have read yet:
 
 ***
-> The Fundamentals, The Context and effect of our work on the world.
+> The Fundamentals, the Context and the Impact of our work on the world:
 > * [https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning](https://arxiv.org/abs/1910.09700)
 > * [All of these links are incredible tbh](https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A)
 >

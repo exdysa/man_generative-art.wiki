@@ -1,3 +1,4 @@
+<a name="top"/>
 arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdysa/man_generative-art/wiki/the-tl;dr-:-a-generative-art-cheat-sheet)
 
 > An alternative Non-Arxiv link for the bored, ESL, otherwise unable, and of course the empirically significant (though stochastically distributed) population correspondingly exacerbated and prone to somnambulistic lapse, linguistic aversion or exhibiting a global bias towards terminologically squeamish behaviour (yes, this is your acid test)
@@ -5,9 +6,6 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 >
 >
 > Sources that I may or may not have read yet (Open in new tabs if you want to chain read)
-
-<a name="top"/>
-CONTENTS
 
 - [The Fundamentals: Context and Impact](#fun)
 - [Basics](#basics)  

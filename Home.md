@@ -1,4 +1,4 @@
-arxiv linkdump
+arxiv linkdump and the generative art cheatsheet
 
 ***
 

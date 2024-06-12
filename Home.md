@@ -33,7 +33,7 @@ arxiv linkdump
 
 older stuff
 > * [https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock](https://arxiv.org/abs/1810.12890)
-> * [https://arxiv.org/abs/1603.09382 stochastic training](https://arxiv.org/abs/1603.09382)
+> * [https://arxiv.org/abs/1603.09382 stochastic depth training](https://arxiv.org/abs/1603.09382)
 > * [https://arxiv.org/abs/1711.10485](https://arxiv.org/abs/1711.10485)
 > * [https://arxiv.org/abs/2105.05233](https://arxiv.org/abs/2105.05233)
 > * [https://arxiv.org/abs/1811.11718](https://arxiv.org/abs/1811.11718)

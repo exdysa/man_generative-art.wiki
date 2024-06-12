@@ -79,3 +79,5 @@ ddpm                                                    high    obsolete        
 > * https://stable-diffusion-art.com/samplers/
 > * https://blog.segmind.com/segmind-vega-2/
 
+> * [https://arxiv.org/abs/1910.04867 VTAB benchmark](https://arxiv.org/abs/1910.04867)
+

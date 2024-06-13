@@ -36,12 +36,16 @@ BASICS
 > * [https://arxiv.org/abs/2404.07724 Guidance](https://arxiv.org/abs/2404.07724)
 > * [https://arxiv.org/abs/2207.12598 Classifer Free Guidance](https://arxiv.org/abs/2207.12598)
 > * [https://arxiv.org/abs/2103.00020 Natural Language Supervision training](https://arxiv.org/abs/2103.00020)
+> * [https://arxiv.org/abs/2301.12247 Semantic Guidance](https://arxiv.org/abs/2301.12247)
+> * [https://arxiv.org/abs/2210.00939 Self-Attention Guidance](https://arxiv.org/abs/2210.00939)
+> * [https://arxiv.org/abs/2202.09778 Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds](https://arxiv.org/abs/2202.09778)
 > * [https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 > * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
 > * [https://arxiv.org/abs/1908.04913 ViT-L](https://arxiv.org/abs/1908.04913)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
 > * [https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers](https://arxiv.org/abs/2211.01324)
+> * [https://arxiv.org/abs/2302.08453 T2i Adapter](https://arxiv.org/abs/2302.08453)
 > * [https://arxiv.org/abs/2302.05543 ControlNET](https://arxiv.org/abs/2302.05543)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
@@ -50,7 +54,7 @@ BASICS
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
 > * [https://arxiv.org/abs/2211.06679 ALTCLIP](https://arxiv.org/abs/2211.06679)
 > * [https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting](https://arxiv.org/abs/2211.13227)
-
+> * (https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing](https://arxiv.org/abs/2301.13826)
 
 > [top](#top)
 

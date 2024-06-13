@@ -9,11 +9,12 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 >
 > Sources that I may or may not have read yet (Open in new tabs if you want to chain read)
 
-- [The Fundamentals: Context and Impact](#fun)
-- [Basics](#basics)  
-- [Restoration](#resto) 
-- [Optimizations](#opt)
-- [Older and Semi-related](#etc) 
+> - [The Fundamentals: Context and Impact](#fun)
+> - [Basics](#basics)  
+> - [Image Models](#models) 
+> - [Restoration](#resto) 
+> - [Optimizations](#opt)
+> - [Older and Semi-related](#etc) 
 
 ***
 <a name="fun"/>
@@ -28,7 +29,6 @@ THE FUNDAMENTALS, THE CONTEXT, AND THE IMPACT OF OUR WORK ON THE WORLD
 <a name="basics"/>
 BASICS
 
-> * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)
 > * [https://arxiv.org/abs/2006.11239 DDPM - Denoising](https://arxiv.org/abs/2006.11239)
 > * [https://arxiv.org/abs/2010.02502 DDIM](https://arxiv.org/abs/2010.02502)
 > * [https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)
@@ -38,19 +38,30 @@ BASICS
 > * [https://arxiv.org/abs/2103.00020 Natural Language Supervision training](https://arxiv.org/abs/2103.00020)
 > * [https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark](https://arxiv.org/abs/2205.11487)
 > * [https://arxiv.org/abs/2010.11929 ViT](https://arxiv.org/abs/2010.11929)
+> * [https://arxiv.org/abs/1908.04913 ViT-L](https://arxiv.org/abs/1908.04913)
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
 > * [https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers](https://arxiv.org/abs/2211.01324)
-> * [https://arxiv.org/abs/2307.01952 SDXL](https://arxiv.org/abs/2307.01952)
-> * [https://arxiv.org/abs/2402.13929 SDXL Lightning](https://arxiv.org/abs/2402.13929)
-> * [https://arxiv.org/abs/2401.02677 Segmind SSD-1V & Vega](https://arxiv.org/abs/2401.02677)
-> * [https://arxiv.org/abs/2310.00426 Pixart-α](https://arxiv.org/abs/2310.00426)
-> * [https://arxiv.org/abs/2401.05252 Pixart-δ](https://arxiv.org/abs/2401.05252)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
 > * [https://arxiv.org/abs/2108.01073 SDEdit](https://arxiv.org/abs/2108.01073)
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
+[top](#top)
+
+<a name="models"/>
+MODELS
+
+> * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)
+> * [https://arxiv.org/abs/2403.03206 Stable Diffusion 3](https://arxiv.org/abs/2403.03206)
+> * [https://arxiv.org/abs/2307.01952 SDXL](https://arxiv.org/abs/2307.01952)
+> * [https://arxiv.org/abs/2402.13929 SDXL Lightning](https://arxiv.org/abs/2402.13929)
+> * [https://arxiv.org/abs/2401.02677 Segmind SSD-1V & Vega](https://arxiv.org/abs/2401.02677)
+> * [https://arxiv.org/abs/2310.00426 Pixart-α](https://arxiv.org/abs/2310.00426)
+> * [https://arxiv.org/abs/2401.05252 Pixart-δ](https://arxiv.org/abs/2401.05252)
+> * [https://arxiv.org/abs/2403.04692 PixArt-Σ](https://arxiv.org/abs/2403.04692)
+> * [https://arxiv.org/abs/2405.08748 HunYuan-DiT](https://arxiv.org/abs/2405.08748)
+> * [https://arxiv.org/abs/2212.09748 DiT](https://arxiv.org/abs/2212.09748)
 
 [top](#top)
 
@@ -65,11 +76,13 @@ RESTORATION
 <a name="opt"/>
 OPTIMIZATIONS
 
+> * [https://arxiv.org/abs/2310.04378 LCM](https://arxiv.org/abs/2310.04378)
 > * [https://arxiv.org/abs/2106.04560 ViT Scaling](https://arxiv.org/abs/2106.04560)
 > * [https://arxiv.org/abs/2302.05442 ViT 22b Scaling](https://arxiv.org/abs/2302.05442)
 > * [https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512)
 > * [https://arxiv.org/abs/2105.14080 adaptive SDE](https://arxiv.org/abs/2105.14080)
 > * [https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency](https://arxiv.org/abs/2112.05682v2)
+> * [https://arxiv.org/abs/2110.02861 8 bit optimizers with 32 bit performance](https://arxiv.org/abs/2110.02861)
 > * [https://arxiv.org/abs/1711.07837 UnFlow unsupervised training](https://arxiv.org/abs/1711.07837)
 > * [https://arxiv.org/abs/1802.05957 GAN Color Normalization](https://arxiv.org/abs/1802.05957)
 > * [https://arxiv.org/abs/2309.11497 FreeU](https://arxiv.org/abs/2309.11497)
@@ -93,8 +106,10 @@ older and semi related/non-arxiv useful
 > * [https://arxiv.org/abs/1811.11718](https://arxiv.org/abs/1811.11718)
 > * [https://arxiv.org/abs/1910.04867 VTAB benchmark](https://arxiv.org/abs/1910.04867)
 > * [https://arxiv.org/abs/1611.07004 pix2pix](https://arxiv.org/abs/1611.07004)
+> * [https://arxiv.org/abs/2403.01779 OOTD clothing try on](https://arxiv.org/abs/2403.01779)
 > * https://stable-diffusion-art.com/samplers/
 > * https://blog.segmind.com/segmind-vega-2/
 
-[top](#top)
+
+> [top](#top)
 

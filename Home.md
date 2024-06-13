@@ -48,7 +48,8 @@ BASICS
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
 
-[top](#top)
+
+> [top](#top)
 
 <a name="models"/>
 MODELS
@@ -64,7 +65,8 @@ MODELS
 > * [https://arxiv.org/abs/2405.08748 HunYuan-DiT](https://arxiv.org/abs/2405.08748)
 > * [https://arxiv.org/abs/2212.09748 DiT](https://arxiv.org/abs/2212.09748)
 
-[top](#top)
+
+> [top](#top)
 
 <a name="resto"/>
 RESTORATION
@@ -73,7 +75,8 @@ RESTORATION
 > * [https://arxiv.org/abs/2108.10257 SwinIR](https://arxiv.org/abs/2108.10257)
 > * [https://arxiv.org/abs/2401.13627 SUPIR](https://arxiv.org/abs/2401.13627)
 
-[top](#top)
+
+> [top](#top)
 
 <a name="opt"/>
 OPTIMIZATIONS
@@ -94,7 +97,8 @@ OPTIMIZATIONS
 > * [https://arxiv.org/html/2312.00858v2 DeepCache](https://arxiv.org/abs/2312.00858v2)
 > * [https://arxiv.org/abs/2102.09672 DDPM optimizing](https://arxiv.org/abs/2102.09672)
 
-[top](#top)
+
+> [top](#top)
 
 <a name="etc"/>
 older and semi related/non-arxiv useful

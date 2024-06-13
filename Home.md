@@ -42,17 +42,20 @@ BASICS
 > * [https://arxiv.org/abs/2304.02643 SAM Segment Anything](https://arxiv.org/abs/2304.02643)
 > * [https://arxiv.org/abs/1706.03762 the Transformer & attention](https://arxiv.org/abs/1706.03762)
 > * [https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers](https://arxiv.org/abs/2211.01324)
+> * [https://arxiv.org/abs/2302.05543 ControlNET](https://arxiv.org/abs/2302.05543)
 > * [https://arxiv.org/abs/1812.06162 Model training observations](https://arxiv.org/abs/1812.06162)
 > * [https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer](https://arxiv.org/abs/2103.14030)
 > * [https://arxiv.org/abs/2108.01073 SDEdit](https://arxiv.org/abs/2108.01073)
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
+> * [https://arxiv.org/abs/2211.06679 ALTCLIP](https://arxiv.org/abs/2211.06679)
+> * [https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting](https://arxiv.org/abs/2211.13227)
 
 
 > [top](#top)
 
 <a name="models"/>
-MODELS
+DIFFUSION MODELS
 
 > * [https://arxiv.org/abs/2112.10752 Latent Diffusion](https://arxiv.org/abs/2112.10752)
 > * [https://arxiv.org/abs/2403.03206 Stable Diffusion 3](https://arxiv.org/abs/2403.03206)

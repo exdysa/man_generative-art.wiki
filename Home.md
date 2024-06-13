@@ -3,8 +3,10 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 <a name="top"/>
 ***
 
-> An alternative Non-Arxiv link for the bored, ESL, otherwise unable, and of course the empirically significant (though stochastically distributed) population correspondingly exacerbated and prone to somnambulistic lapse, linguistic aversion or exhibiting a global bias towards terminologically squeamish behaviour (yes, this is your acid test)
+> An alternative Non-Arxiv link for the bored, ESL, otherwise unable, and of course the empirically significant (though stochastically distributed) population correspondingly exacerbated and prone to somnambulistic lapse, linguistic aversion or exhibiting a global bias towards terminologically squeamish behaviour (yes, this is your acid test):
+>
 > [github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/ Deep Dive into AI with MLX](https://github.com/neobundy/Deep-Dive-Into-AI-With-MLX-PyTorch/tree/master/deep-dives)
+>
 >
 >
 > Sources that I may or may not have read yet (Open in new tabs if you want to chain read)
@@ -55,6 +57,7 @@ BASICS
 > * [https://arxiv.org/abs/2211.06679 ALTCLIP](https://arxiv.org/abs/2211.06679)
 > * [https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting](https://arxiv.org/abs/2211.13227)
 > * (https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing](https://arxiv.org/abs/2301.13826)
+
 
 > [top](#top)
 

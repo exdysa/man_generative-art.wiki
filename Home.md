@@ -47,6 +47,7 @@ BASICS
 > * [https://arxiv.org/abs/2108.01073 SDEdit](https://arxiv.org/abs/2108.01073)
 > * [https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping](https://arxiv.org/abs/2312.02238)
 > * [https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image](https://arxiv.org/abs/2210.05559)
+
 [top](#top)
 
 <a name="models"/>
@@ -71,6 +72,7 @@ RESTORATION
 > * [https://arxiv.org/abs/2107.10833 RealESRGAN](https://arxiv.org/abs/2107.10833)
 > * [https://arxiv.org/abs/2108.10257 SwinIR](https://arxiv.org/abs/2108.10257)
 > * [https://arxiv.org/abs/2401.13627 SUPIR](https://arxiv.org/abs/2401.13627)
+
 [top](#top)
 
 <a name="opt"/>

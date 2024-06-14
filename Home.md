@@ -59,8 +59,6 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2404.07724 Guidance
 
-
-
 > [top](#top)
 
 <a name="models"/>
@@ -75,6 +73,7 @@ Diffusion Models
 > * https://arxiv.org/abs/2402.13929 SDXL Lightning
 > * https://arxiv.org/abs/2403.03206 Stable Diffusion 3
 > * https://arxiv.org/abs/2403.04692 PixArt-Σ
+> * https://arxiv.org/abs/2404.13686 Hyper-SD
 > * https://arxiv.org/abs/2405.08748 HunYuan-DiT
 
 

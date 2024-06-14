@@ -58,6 +58,7 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2304.02643 SAM Segment Anything
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2404.07724 Guidance
+> * https://huggingface.co/papers/2406.09416 Scaling detail using Multi Resolution Network and Time-Dependent Layer Normalization to prevent distortions
 
 > [top](#top)
 
@@ -107,12 +108,13 @@ Various Optimizations
 > * https://arxiv.org/abs/2311.05556 LCM-LoRA
 > * https://arxiv.org/abs/2311.17137 Intrinsic LoRA
 > * https://arxiv.org/abs/2312.00858v2 DeepCache
+> * https://arxiv.org/abs/2406.08552 DiTFastAttn: Attention Compression
 
 
 > [top](#top)
 
 <a name="etc"/>
-older and semi related/non-arxiv useful
+older/semi related/non-arxiv/useful
 
 > * https://arxiv.org/abs/1603.09382 stochastic depth training
 > * https://arxiv.org/abs/1611.07004 pix2pix

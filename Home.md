@@ -52,7 +52,7 @@ Solvers, Attention, and Language Training
 > * [https://arxiv.org/abs/2211.06679](https://arxiv.org/abs/2211.06679) ALTCLIP
 > * [https://arxiv.org/abs/2211.13227](https://arxiv.org/abs/2211.13227) Exemplar Based I2I Inpainting
 > * [https://arxiv.org/abs/2301.12247](https://arxiv.org/abs/2301.12247) Semantic Guidance
-> * (https://arxiv.org/abs/2301.13826](https://arxiv.org/abs/2301.13826) Attend-and-excite Attention Guidance, Generative Semantic Nursing
+> * (https://arxiv.org/abs/2301.13826](https://arxiv.org/abs/2301.13826) Attend-and-Excite Guidance, Generative Semantic Nursing
 > * [https://arxiv.org/abs/2302.05543](https://arxiv.org/abs/2302.05543) ControlNET
 > * [https://arxiv.org/abs/2302.08453](https://arxiv.org/abs/2302.08453) T2i Adapter
 > * [https://arxiv.org/abs/2304.02643](https://arxiv.org/abs/2304.02643) SAM Segment Anything

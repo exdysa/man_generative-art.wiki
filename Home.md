@@ -58,7 +58,7 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2304.02643 SAM Segment Anything
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2404.07724 Guidance
-> * https://huggingface.co/papers/2406.09416 Scaling detail using Multi Resolution Network and Time-Dependent Layer Normalization to prevent distortions
+> * https://huggingface.co/papers/2406.09416 Scaling detail using multiple networks and normalization to prevent distortions
 
 > [top](#top)
 

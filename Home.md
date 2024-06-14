@@ -119,11 +119,11 @@ older and semi related/non-arxiv useful
 > * https://arxiv.org/abs/1611.07004 pix2pix
 > * https://arxiv.org/abs/1711.10485
 > * https://arxiv.org/abs/1806.02658 Super resolution particulars
-> * ttps://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock]
+> * https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock]
 > * https://arxiv.org/abs/1811.11718
 > * https://arxiv.org/abs/1910.04867 VTAB benchmark
 > * https://arxiv.org/abs/2105.05233
-> * ]ttps://arxiv.org/abs/2303.13439 Pix2Pix vid gen
+> * https://arxiv.org/abs/2303.13439 Pix2Pix vid gen
 > * https://arxiv.org/abs/2403.01779 OOTD clothing try on
 > * https://blog.segmind.com/segmind-vega-2/
 > * https://stable-diffusion-art.com/samplers/

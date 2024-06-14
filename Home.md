@@ -22,10 +22,10 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 <a name="fun"/>
 THE FUNDAMENTALS, THE CONTEXT, AND THE IMPACT OF OUR WORK ON THE WORLD
 
-> * [https://arxiv.org/abs/1910.09700](https://arxiv.org/abs/1910.09700) Quantifying the Carbon Emissions of Machine Learning
-> * [https://arxiv.org/abs/2208.11695](https://arxiv.org/abs/2208.11695) How ImageNet Misrepresents Biodiversity
-> * [https://arxiv.org/abs/1912.11945](https://arxiv.org/abs/1912.11945) On the Morality of Artificial Intelligence
-> * [https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A](https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A) All of this person's work is incredible tbh
+> * https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning
+> * https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity
+> * https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence
+> * https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A All of this person's work is incredible tbh
 > 
 
 <a name="basics"/>
@@ -99,7 +99,7 @@ Various Optimizations
 > * https://arxiv.org/abs/2105.14080 adaptive SDE
 > * https://arxiv.org/abs/2106.04560 ViT Scaling
 > * https://arxiv.org/abs/2110.02861 8 bit optimizers with 32 bit performance
-> * https://arxiv.org/abs/2112.05682v2Self Attention memory efficiency
+> * https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency
 > * https://arxiv.org/abs/2202.00512 Distillation
 > * https://arxiv.org/abs/2302.05442 ViT 22b Scaling
 > * https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise

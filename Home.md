@@ -100,7 +100,7 @@ Various Optimizations
 > * https://arxiv.org/abs/2106.04560 ViT Scaling
 > * https://arxiv.org/abs/2110.02861 8 bit optimizers with 32 bit performance
 > * https://arxiv.org/abs/2112.05682v2Self Attention memory efficiency
-> * https://arxiv.org/abs/2202.00512 Distillation](https://arxiv.org/abs/2202.00512
+> * https://arxiv.org/abs/2202.00512 Distillation
 > * https://arxiv.org/abs/2302.05442 ViT 22b Scaling
 > * https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise
 > * https://arxiv.org/abs/2309.11497 FreeU

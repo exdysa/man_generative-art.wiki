@@ -114,7 +114,7 @@ Various Optimizations
 > [top](#top)
 
 <a name="etc"/>
-older/semi related/non-arxiv/useful
+older/semi related/non-arxiv/useful and some practical stuff
 
 > * https://arxiv.org/abs/1603.09382 stochastic depth training
 > * https://arxiv.org/abs/1611.07004 pix2pix

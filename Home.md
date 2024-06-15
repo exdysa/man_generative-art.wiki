@@ -111,6 +111,7 @@ Various Optimizations
 > * https://arxiv.org/abs/2311.05556 LCM-LoRA
 > * https://arxiv.org/abs/2311.17137 Intrinsic LoRA
 > * https://arxiv.org/abs/2312.00858v2 DeepCache
+> * https://huggingface.co/papers/2405.18407 PCM Phased Consistency
 > * https://arxiv.org/abs/2406.08552 DiTFastAttn: Attention Compression
 
 

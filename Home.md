@@ -41,6 +41,7 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
 > * https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer
 > * https://arxiv.org/abs/2108.01073 SDEdit
+> * https://arxiv.org/abs/2112.10003 CLIPSeg
 > * https://arxiv.org/abs/2202.09778 Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
 > * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
 > * https://arxiv.org/abs/2206.00927 DPM Solver
@@ -53,12 +54,14 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
 > * https://arxiv.org/abs/2301.12247 Semantic Guidance
 > * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
+> * https://arxiv.org/abs/2302.04867 UniPC Sampler
 > * https://arxiv.org/abs/2302.05543 ControlNET
 > * https://arxiv.org/abs/2302.08453 T2i Adapter
+> * https://arxiv.org/abs/2303.06555 UniDiffuser
 > * https://arxiv.org/abs/2304.02643 SAM Segment Anything
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2404.07724 Guidance
-> * https://huggingface.co/papers/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
+> * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
 
 > [top](#top)
 

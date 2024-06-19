@@ -78,8 +78,8 @@ Diffusion Models
 > * https://arxiv.org/abs/2403.03206 Stable Diffusion 3
 > * https://arxiv.org/abs/2403.04692 PixArt-Σ
 > * https://arxiv.org/abs/2404.13686 Hyper-SD
+> * https://arxiv.org/abs/2405.05945 Lumina T2X
 > * https://arxiv.org/abs/2405.08748 HunYuan-DiT
-
 
 > [top](#top)
 

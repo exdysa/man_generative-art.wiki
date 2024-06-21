@@ -44,6 +44,7 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2112.10003 CLIPSeg
 > * https://arxiv.org/abs/2202.09778 Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
 > * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
+> * https://arxiv.org/abs/2205.14135 Flash Attention
 > * https://arxiv.org/abs/2206.00927 DPM Solver
 > * https://arxiv.org/abs/2207.12598 Classifer Free Guidance
 > * https://arxiv.org/abs/2210.00939 Self-Attention Guidance

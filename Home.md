@@ -124,13 +124,14 @@ older/semi related/non-arxiv/useful and some practical stuff
 
 > * https://arxiv.org/abs/1603.09382 stochastic depth training
 > * https://arxiv.org/abs/1611.07004 pix2pix
-> * https://arxiv.org/abs/1711.10485
+> * https://arxiv.org/abs/1711.10485 Attentional GAN
 > * https://arxiv.org/abs/1806.02658 Super resolution particulars
 > * https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock]
-> * https://arxiv.org/abs/1811.11718
+> * https://arxiv.org/abs/1811.11718 Convolution Padding VS Zero Padding
 > * https://arxiv.org/abs/1910.04867 VTAB benchmark
-> * https://arxiv.org/abs/2105.05233
+> * https://arxiv.org/abs/2105.05233 Comparative study of diffusion and GAN
 > * https://arxiv.org/abs/2303.13439 Pix2Pix vid gen
+> * https://arxiv.org/abs/2306.07154 InstructPix2Pix
 > * https://arxiv.org/abs/2403.12171 EasyJailbreak
 > * https://arxiv.org/abs/2403.01779 OOTD clothing try on
 > * https://blog.segmind.com/segmind-vega-2/

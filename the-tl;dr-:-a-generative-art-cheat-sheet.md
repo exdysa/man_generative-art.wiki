@@ -26,8 +26,8 @@ AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
                     DESCRIPTION             OPINION
     clipskip        aesthetic/base function effect depends on preference & checkpoint training
-    text g (xl)     natural language prompt VIT-G, the sd 2.1 interpreter, more fluid
-    text l (xl)     tags, comma separated   VIT-L, the sd 1.5 interpreter, limited
+    text g (xl)     natural language prompt VIT-G, more fluid, interpreter used in sd 2.1
+    text l (xl)     tags, comma separated   VIT-L, limited, interpreter used in sd 1.5
     l+g combined    changes aesthetics      often better vs l+ and g+ different, but not always
     freeu(v2)       general aesthetics      good. mostly chaos or contrast adjustment
                                             b increase / s  decrease) b=stronger

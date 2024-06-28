@@ -63,7 +63,9 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2312.12491 StreamDiffusion real time generating and modifying
 > * https://arxiv.org/abs/2401.14423 Advanced Prompt Engineering
+> * https://arxiv.org/abs/2404.10177
 > * https://arxiv.org/abs/2404.07724 Guidance
+> * https://arxiv.org/abs/2406.10163 
 > * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
 
 > [top](#top)

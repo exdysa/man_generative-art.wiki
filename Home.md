@@ -34,6 +34,7 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/1706.03762 the Transformer & attention
 > * https://arxiv.org/abs/1812.06162 Model training observations
 > * https://arxiv.org/abs/1908.04913 ViT-L
+> * https://arxiv.org/abs/1910.10683 T5 Variations
 > * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
 > * https://arxiv.org/abs/2010.02502 DDIM Implicit Denoising
 > * https://arxiv.org/abs/2010.11929 ViT

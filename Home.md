@@ -3,56 +3,72 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 <a name="top"/>
 ***
 
-> - [Solvers, Attention, and Language](#basics)  
 > - [Diffusion Models](#models) 
-> - [Restoration](#resto) 
+> - [Language-Learning Mideks](#LLM)
+> - [Attention](#attention)  
+> - [Schedulers/Solvers](#schedulers)
+> - [Image Restoration](#resto) 
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related](#etc) 
 > - [Personal Interest](#fun)
 
 ***
-<a name="basics"/>
-Solvers, Attention, and Language Training
+<a name="schedulers"/>
+Schedulers
+> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
+> * https://arxiv.org/abs/2010.02502v4 DDIM Implicit Denoising
+> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2)
+> * https://arxiv.org/abs/2206.00927 DPM Solver
+> * https://arxiv.org/abs/2211.01095 DPM Solver ++
+> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
+> * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
+> * https://arxiv.org/abs/2302.04867 UniPC Sampler
 
+> [top](#top)
+
+<a name="attention"/>
+Attention
 > * https://arxiv.org/abs/1406.2661 Generative Adversarial Networks
 > * https://arxiv.org/abs/1706.03762 the Transformer & attention
-> * https://arxiv.org/abs/1812.06162 Model training observations
-> * https://arxiv.org/abs/1908.04913 ViT-L
-> * https://arxiv.org/abs/1910.10683 T5 Variations
-> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
-> * https://arxiv.org/abs/2010.02502 DDIM Implicit Denoising
-> * https://arxiv.org/abs/2010.11929 ViT
-> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
-> * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
+> * https://arxiv.org/abs/1711.10485 Attentional GAN
 > * https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer
 > * https://arxiv.org/abs/2108.01073 SDEdit
-> * https://arxiv.org/abs/2112.10003 CLIPSeg
-> * https://arxiv.org/abs/2202.09778 Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
-> * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
 > * https://arxiv.org/abs/2205.14135 Flash Attention
-> * https://arxiv.org/abs/2206.00927 DPM Solver
-> * https://arxiv.org/abs/2207.12598 Classifer Free Guidance
-> * https://arxiv.org/abs/2210.00939 Self-Attention Guidance
+
 > * https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image
-> * https://arxiv.org/abs/2211.01095 DPM Solver ++
 > * https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers
-> * https://arxiv.org/abs/2211.06679 ALTCLIP
 > * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
-> * https://arxiv.org/abs/2301.12247 Semantic Guidance
-> * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
-> * https://arxiv.org/abs/2302.04867 UniPC Sampler
+
 > * https://arxiv.org/abs/2302.05543 ControlNET
 > * https://arxiv.org/abs/2302.08453 T2i Adapter
 > * https://arxiv.org/abs/2303.06555 UniDiffuser
 > * https://arxiv.org/abs/2304.02643 SAM Segment Anything
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2312.12491 StreamDiffusion real time generating and modifying
-> * https://arxiv.org/abs/2401.14423 Advanced Prompt Engineering
 > * https://arxiv.org/abs/2403.08857
 > * https://arxiv.org/abs/2404.10177
 > * https://arxiv.org/abs/2404.07724 Guidance
 > * https://arxiv.org/abs/2406.10163 
 > * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
+
+> [top](#top)
+
+> * https://arxiv.org/abs/2207.12598 Classifer Free Guidance
+> * https://arxiv.org/abs/2210.00939 Self-Attention Guidance
+> * https://arxiv.org/abs/2301.12247 Semantic Guidance
+> * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
+
+<a name="LLM"/>
+LLM
+
+> * https://arxiv.org/abs/1908.04913 ViT-L
+> * https://arxiv.org/abs/1910.10683 T5 Variations
+> * https://arxiv.org/abs/2010.11929 ViT
+> * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
+> * https://arxiv.org/abs/2112.10003 CLIPSeg
+> * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
+> * https://arxiv.org/abs/2211.06679 ALTCLIP
+
 
 > [top](#top)
 
@@ -94,6 +110,7 @@ Various Optimizations
 > * https://arxiv.org/abs/2102.09672 DDPM optimizing
 > * https://arxiv.org/abs/2105.14080 adaptive SDE
 > * https://arxiv.org/abs/2106.04560 ViT Scaling
+> * https://arxiv.org/abs/2207.04316 Patching diffusion models to increase efficiency
 > * https://arxiv.org/abs/2110.02861 8 bit optimizers with 32 bit performance
 > * https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency
 > * https://arxiv.org/abs/2202.00512 Distillation
@@ -115,7 +132,6 @@ older/semi related/non-arxiv/useful and some practical stuff
 
 > * https://arxiv.org/abs/1603.09382 stochastic depth training
 > * https://arxiv.org/abs/1611.07004 pix2pix
-> * https://arxiv.org/abs/1711.10485 Attentional GAN
 > * https://arxiv.org/abs/1806.02658 Super resolution particulars
 > * https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock]
 > * https://arxiv.org/abs/1811.11718 Convolution Padding VS Zero Padding
@@ -123,13 +139,16 @@ older/semi related/non-arxiv/useful and some practical stuff
 > * https://arxiv.org/abs/2105.05233 Comparative study of diffusion and GAN
 > * https://arxiv.org/abs/2303.13439 Pix2Pix vid gen
 > * https://arxiv.org/abs/2306.07154 InstructPix2Pix
-> * https://arxiv.org/abs/2403.12171 EasyJailbreak
 > * https://arxiv.org/abs/2403.01779 OOTD clothing try on
 > * https://blog.segmind.com/segmind-vega-2/
 > * https://stable-diffusion-art.com/samplers/
+> * https://arxiv.org/abs/1812.06162 Model training observations
 
 <a name="fun"/>
-Personal interest
+Personal interest in no particular order
+
+> * https://arxiv.org/abs/2401.14423 Advanced Prompt Engineering
+> * https://arxiv.org/abs/2403.12171 EasyJailbreak
 
 > * https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning
 > * https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity

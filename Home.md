@@ -78,7 +78,7 @@ Diffusion Models
 > * https://arxiv.org/abs/2212.09748 DiT
 > * https://arxiv.org/abs/2307.01952 SDXL
 > * https://arxiv.org/abs/2310.00426 Pixart-α
-> * ### https://arxiv.org/abs/2310.16825 CommonCanvas - Diffusion from Collective Commons images
+> * https://arxiv.org/abs/2310.16825 CommonCanvas - Diffusion from Collective Commons images
 > * https://arxiv.org/abs/2401.02677 Segmind SSD-1V & Vega
 > * https://arxiv.org/abs/2401.05252 Pixart-δ
 > * https://arxiv.org/abs/2402.13929 SDXL Lightning

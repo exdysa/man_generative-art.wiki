@@ -14,6 +14,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 <a name="basics"/>
 Solvers, Attention, and Language Training
 
+> * https://arxiv.org/abs/1406.2661 Generative Adversarial Networks
 > * https://arxiv.org/abs/1706.03762 the Transformer & attention
 > * https://arxiv.org/abs/1812.06162 Model training observations
 > * https://arxiv.org/abs/1908.04913 ViT-L

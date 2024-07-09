@@ -1,45 +1,6 @@
 
 AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
 
-> spurious claims made as of 6/11/24. I do hope to gather more knowledge than this. feel free to correct me in DMs or put me on blast in ComfyUI channel on Matrix.
-
-***
-
-```    THINGS WITH BIG EFFECT
-
-                    A SIMPLE DESCRIPTION    MORE TECHNICAL DESCRIPTION      
-    checkpoint      image data              a trained diffusion model
-    lora            prioritize attributes   attention weight modification 
-    hypernetwork    add attributes          attention network addition
-    embedding       add new keywords        textual inversion
-    prompt          idea for the image      content to be denoised from the latent
-    cfg             contrast/blur           prompt guidance (1 - looser / stricter + 16...n)
-    dimensions      composition/proportions pixel count/arrangement
-    latent          smol space              scaling space where noise gets manipulated
-    seed            most aspects changes    randomness/reproducibility
-    sampler         most aspects changes    method of interpreting image from noise
-    scheduler       balance accuracy/speed  speed and scale of noise prediction
-    vae             smol space in/out       latent space encoding/decoding
-    Upscale         enlarger models         the biggest details
-
-    THINGS WITH SMALLER EFFECT
-
-                    DESCRIPTION             OPINION
-    clipskip        aesthetic/base function effect depends on preference & checkpoint training
-    text g (xl)     natural language prompt VIT-G, more fluid, interpreter used in sd 2.1
-    text l (xl)     tags, comma separated   VIT-L, limited, interpreter used in sd 1.5
-    l+g combined    changes aesthetics      often better vs l+ and g+ different, but not always
-    freeu(v2)       general aesthetics      good. mostly chaos or contrast adjustment
-                                            b increase / s  decrease) b=stronger
-    koya            accuracy improvement    essential for generating dimension exceeding specs
-                                            pixel areas : sd = 512x512, xl = 1024x1024, etc
-                                            other times? :shrug:
-    taesd/taesdxl   speed & proofing        fast but lossy, good for 'sketching')
-    fp16            sometimes helps speed   essential for low ram users, can sometimes break vae
-    lcm lora        speed                   fast, strict (ddim+sgm uniform, tcd scheduler ++quality)
-    PCM LORAS       speed                   faster, strict ddim/euler simple/sgm/ddm_uniform
-
-
 
 |samplers ranked by 
                     quality/step count/realism/usefulness (OPINION)

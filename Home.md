@@ -4,78 +4,22 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 ***
 
 > - [Diffusion Models](#models) 
-> - [Language-Learning Mideks](#LLM)
+> - [Language-Learning Models](#llm)
+> - [Image Restoration](#resto)
+> - [Schedulers/Solvers](#schedulers) 
 > - [Attention](#attention)  
-> - [Schedulers/Solvers](#schedulers)
-> - [Image Restoration](#resto) 
+> - [Guidance](#guidance)  
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related](#etc) 
 > - [Personal Interest](#fun)
 
 ***
-<a name="schedulers"/>
-Schedulers
-> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
-> * https://arxiv.org/abs/2010.02502v4 DDIM Implicit Denoising
-> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2)
-> * https://arxiv.org/abs/2206.00927 DPM Solver
-> * https://arxiv.org/abs/2211.01095 DPM Solver ++
-> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
-> * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
-> * https://arxiv.org/abs/2302.04867 UniPC Sampler
-
-> [top](#top)
-
-<a name="attention"/>
-Attention
-> * https://arxiv.org/abs/1406.2661 Generative Adversarial Networks
-> * https://arxiv.org/abs/1706.03762 the Transformer & attention
-> * https://arxiv.org/abs/1711.10485 Attentional GAN
-> * https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer
-> * https://arxiv.org/abs/2108.01073 SDEdit
-> * https://arxiv.org/abs/2205.14135 Flash Attention
-
-> * https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image
-> * https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers
-> * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
-
-> * https://arxiv.org/abs/2302.05543 ControlNET
-> * https://arxiv.org/abs/2302.08453 T2i Adapter
-> * https://arxiv.org/abs/2303.06555 UniDiffuser
-> * https://arxiv.org/abs/2304.02643 SAM Segment Anything
-> * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
-> * https://arxiv.org/abs/2312.12491 StreamDiffusion real time generating and modifying
-> * https://arxiv.org/abs/2403.08857
-> * https://arxiv.org/abs/2404.10177
-> * https://arxiv.org/abs/2404.07724 Guidance
-> * https://arxiv.org/abs/2406.10163 
-> * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
-
-> [top](#top)
-
-> * https://arxiv.org/abs/2207.12598 Classifer Free Guidance
-> * https://arxiv.org/abs/2210.00939 Self-Attention Guidance
-> * https://arxiv.org/abs/2301.12247 Semantic Guidance
-> * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
-
-<a name="LLM"/>
-LLM
-
-> * https://arxiv.org/abs/1908.04913 ViT-L
-> * https://arxiv.org/abs/1910.10683 T5 Variations
-> * https://arxiv.org/abs/2010.11929 ViT
-> * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
-> * https://arxiv.org/abs/2112.10003 CLIPSeg
-> * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
-> * https://arxiv.org/abs/2211.06679 ALTCLIP
-
-
-> [top](#top)
 
 <a name="models"/>
 Diffusion Models
 
 > * https://arxiv.org/abs/2112.10752 Latent Diffusion
+> * https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers
 > * https://arxiv.org/abs/2212.09748 DiT
 > * https://arxiv.org/abs/2307.01952 SDXL
 > * https://arxiv.org/abs/2310.00426 Pixart-α
@@ -92,13 +36,69 @@ Diffusion Models
 
 > [top](#top)
 
-<a name="resto"/>
-Image Restoration
+<a name="LLM"/>
+Language-Learning Models
 
+> * https://arxiv.org/abs/1908.04913 ViT-L
+> * https://arxiv.org/abs/1910.10683 T5 Variations
+> * https://arxiv.org/abs/2010.11929 ViT
+> * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
+> * https://arxiv.org/abs/2106.04560 ViT Scaling
+> * https://arxiv.org/abs/2112.10003 CLIPSeg
+> * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
+> * https://arxiv.org/abs/2211.06679 ALTCLIP
+> * https://arxiv.org/abs/2403.08857 Evaluating Multi-Modal LLMs
+
+> [top](#top)
+<a name="resto"/>
+Image Restoration Models
+
+> * https://arxiv.org/abs/1802.05957 GAN Color Normalization
 > * https://arxiv.org/abs/2107.10833 RealESRGAN
 > * https://arxiv.org/abs/2108.10257 SwinIR
 > * https://arxiv.org/abs/2401.13627 SUPIR
 
+> [top](#top)
+
+<a name="schedulers"/>
+Schedulers
+
+> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
+> * https://arxiv.org/abs/2010.02502v4 DDIM Implicit Denoising
+> * https://arxiv.org/abs/2102.09672 DDPM optimizing
+> * https://arxiv.org/abs/2105.14080 adaptive SDE
+> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2)
+> * https://arxiv.org/abs/2206.00927 DPM Solver
+> * https://arxiv.org/abs/2211.01095 DPM Solver ++
+> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
+> * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
+> * https://arxiv.org/abs/2302.04867 UniPC Sampler
+> * https://arxiv.org/abs/2310.04378 LCM
+
+> [top](#top)
+
+<a name="attention"/>
+Attention
+
+> * https://arxiv.org/abs/1406.2661 Generative Adversarial Networks
+> * https://arxiv.org/abs/1706.03762 the Transformer & attention
+> * https://arxiv.org/abs/1711.10485 Attentional GAN
+> * https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer
+> * https://arxiv.org/abs/2108.01073 SDEdit
+> * https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency
+> * https://arxiv.org/abs/2205.14135 Flash Attention
+> * https://arxiv.org/abs/2406.08552 DiTFastAttn: Attention Compression
+
+> [top](#top)
+
+<a name="Guidance"/>
+Guidance
+
+> * https://arxiv.org/abs/2207.12598 Classifer Free Guidance
+> * https://arxiv.org/abs/2210.00939 Self-Attention Guidance
+> * https://arxiv.org/abs/2301.12247 Semantic Guidance
+> * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
+> * https://arxiv.org/abs/2404.07724 Guidance
 
 > [top](#top)
 
@@ -106,23 +106,27 @@ Image Restoration
 Various Optimizations
 
 > * https://arxiv.org/abs/1711.07837 UnFlow unsupervised training
-> * https://arxiv.org/abs/1802.05957 GAN Color Normalization
-> * https://arxiv.org/abs/2102.09672 DDPM optimizing
-> * https://arxiv.org/abs/2105.14080 adaptive SDE
-> * https://arxiv.org/abs/2106.04560 ViT Scaling
 > * https://arxiv.org/abs/2207.04316 Patching diffusion models to increase efficiency
 > * https://arxiv.org/abs/2110.02861 8 bit optimizers with 32 bit performance
-> * https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency
 > * https://arxiv.org/abs/2202.00512 Distillation
 > * https://arxiv.org/abs/2302.05442 ViT 22b Scaling
+> * https://arxiv.org/abs/2302.05543 ControlNET
+> * https://arxiv.org/abs/2302.08453 T2i Adapter
+> * https://arxiv.org/abs/2303.06555 UniDiffuser
 > * https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise
 > * https://arxiv.org/abs/2309.11497 FreeU
-> * https://arxiv.org/abs/2310.04378 LCM
 > * https://arxiv.org/abs/2311.05556 LCM-LoRA
 > * https://arxiv.org/abs/2311.17137 Intrinsic LoRA
 > * https://arxiv.org/abs/2312.00858v2 DeepCache
+> * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
+> * https://arxiv.org/abs/2312.12491 StreamDiffusion real time generating and modifying
 > * https://arxiv.org/abs/2405.18407 PCM Phased Consistency
-> * https://arxiv.org/abs/2406.08552 DiTFastAttn: Attention Compression
+> * https://arxiv.org/abs/2304.02643 SAM Segment Anything
+> * https://arxiv.org/abs/2404.10177 Corrupted data training
+> * https://arxiv.org/abs/2406.10163 Pd Mesh
+> * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
+> * https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image
+> * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
 
 
 > [top](#top)

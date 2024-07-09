@@ -72,6 +72,7 @@ Diffusion Models
 > * https://arxiv.org/abs/2404.13686 Hyper-SD
 > * https://arxiv.org/abs/2405.05945 Lumina T2X
 > * https://arxiv.org/abs/2405.08748 HunYuan-DiT
+> * https://arxiv.org/abs/2406.18583 Lumina-Next (Next-DiT)
 
 > [top](#top)
 

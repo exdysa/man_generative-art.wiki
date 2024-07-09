@@ -9,7 +9,7 @@ AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
                 CONVERGENCE     SPEED   QUALITY         STEP    DETAILS REALISM TL;DR
 dpm++ 2M        (+converge)             ++q with karras >17             +real   control             
 lms             (-converge)             +q with karras  >30 steps
-ddim            (- until 15 steps)      ++quality       >15 -30         -real   speed
+ddim            (- until 15 steps)      ++quality       >15 -30                 speed
 ++ sde          (-converge)     x2      ++q w/o karras,         step flux       diversity
 dpm++ 2m sde    (-converge)     x2      +q, exponential                         diversity
 

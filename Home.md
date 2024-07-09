@@ -10,8 +10,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > - [Attention](#attention)  
 > - [Guidance](#guidance)  
 > - [Various Efficiency Optimizations](#opt)
-> - [Older and Semi-related](#etc) 
-> - [Personal Interest](#fun)
+> - [Older and Semi-related Interest](#etc)
 
 ***
 
@@ -50,6 +49,7 @@ Language-Learning Models
 > * https://arxiv.org/abs/2403.08857 Evaluating Multi-Modal LLMs
 
 > [top](#top)
+
 <a name="resto"/>
 Image Restoration Models
 
@@ -132,7 +132,7 @@ Various Optimizations
 > [top](#top)
 
 <a name="etc"/>
-older/semi related/non-arxiv/useful and some practical stuff
+older/semi related/non-arxiv/useful and some practical stuff in no particular order
 
 > * https://arxiv.org/abs/1603.09382 stochastic depth training
 > * https://arxiv.org/abs/1611.07004 pix2pix
@@ -147,17 +147,12 @@ older/semi related/non-arxiv/useful and some practical stuff
 > * https://blog.segmind.com/segmind-vega-2/
 > * https://stable-diffusion-art.com/samplers/
 > * https://arxiv.org/abs/1812.06162 Model training observations
-
-<a name="fun"/>
-Personal interest in no particular order
-
 > * https://arxiv.org/abs/2401.14423 Advanced Prompt Engineering
 > * https://arxiv.org/abs/2403.12171 EasyJailbreak
-
 > * https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning
 > * https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity
 > * https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence
 > * https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A All of this person's work is incredible tbh
-> 
+
 > [top](#top)
 

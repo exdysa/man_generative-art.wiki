@@ -1,7 +1,7 @@
 
 AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE
-
-
+***
+```   
 |samplers ranked by 
                     quality/step count/realism/usefulness (OPINION)
                     speed/convergence (OBJECTIVE vs Euler)

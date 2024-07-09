@@ -3,23 +3,14 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 <a name="top"/>
 ***
 
-> - [The Fundamentals: Context and Impact](#fun)
 > - [Solvers, Attention, and Language](#basics)  
 > - [Diffusion Models](#models) 
 > - [Restoration](#resto) 
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related](#etc) 
+> - [Personal Interest](#fun)
 
 ***
-<a name="fun"/>
-THE FUNDAMENTALS, THE CONTEXT, AND THE IMPACT OF OUR WORK ON THE WORLD
-
-> * https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning
-> * https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity
-> * https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence
-> * https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A All of this person's work is incredible tbh
-> 
-
 <a name="basics"/>
 Solvers, Attention, and Language Training
 
@@ -56,6 +47,7 @@ Solvers, Attention, and Language Training
 > * https://arxiv.org/abs/2312.02238 X-Adapter modular model mapping
 > * https://arxiv.org/abs/2312.12491 StreamDiffusion real time generating and modifying
 > * https://arxiv.org/abs/2401.14423 Advanced Prompt Engineering
+> * https://arxiv.org/abs/2403.08857
 > * https://arxiv.org/abs/2404.10177
 > * https://arxiv.org/abs/2404.07724 Guidance
 > * https://arxiv.org/abs/2406.10163 
@@ -134,6 +126,13 @@ older/semi related/non-arxiv/useful and some practical stuff
 > * https://blog.segmind.com/segmind-vega-2/
 > * https://stable-diffusion-art.com/samplers/
 
+<a name="fun"/>
+Personal interest
 
+> * https://arxiv.org/abs/1910.09700 Quantifying the Carbon Emissions of Machine Learning
+> * https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity
+> * https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence
+> * https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A All of this person's work is incredible tbh
+> 
 > [top](#top)
 

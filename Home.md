@@ -3,12 +3,12 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 <a name="top"/>
 ***
 
-> - [Diffusion Models](#models) 
+> - [Diffusion Models](#models)
+> - [Attention](#attention)
+> - [Guidance](#guidance)
+> - [Schedulers/Solvers](#schedulers)
 > - [Language-Learning Models](#llm)
 > - [Image Restoration](#resto)
-> - [Schedulers/Solvers](#schedulers) 
-> - [Attention](#attention)  
-> - [Guidance](#guidance)  
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related Interest](#etc)
 
@@ -35,47 +35,6 @@ Diffusion Models
 
 > [top](#top)
 
-<a name="LLM"/>
-Language-Learning Models
-
-> * https://arxiv.org/abs/1908.04913 ViT-L
-> * https://arxiv.org/abs/1910.10683 T5 Variations
-> * https://arxiv.org/abs/2010.11929 ViT
-> * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
-> * https://arxiv.org/abs/2106.04560 ViT Scaling
-> * https://arxiv.org/abs/2112.10003 CLIPSeg
-> * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
-> * https://arxiv.org/abs/2211.06679 ALTCLIP
-> * https://arxiv.org/abs/2403.08857 Evaluating Multi-Modal LLMs
-
-> [top](#top)
-
-<a name="resto"/>
-Image Restoration Models
-
-> * https://arxiv.org/abs/1802.05957 GAN Color Normalization
-> * https://arxiv.org/abs/2107.10833 RealESRGAN
-> * https://arxiv.org/abs/2108.10257 SwinIR
-> * https://arxiv.org/abs/2401.13627 SUPIR
-
-> [top](#top)
-
-<a name="schedulers"/>
-Schedulers
-
-> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
-> * https://arxiv.org/abs/2010.02502v4 DDIM Implicit Denoising
-> * https://arxiv.org/abs/2102.09672 DDPM optimizing
-> * https://arxiv.org/abs/2105.14080 adaptive SDE
-> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2)
-> * https://arxiv.org/abs/2206.00927 DPM Solver
-> * https://arxiv.org/abs/2211.01095 DPM Solver ++
-> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
-> * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
-> * https://arxiv.org/abs/2302.04867 UniPC Sampler
-
-> [top](#top)
-
 <a name="attention"/>
 Attention
 
@@ -98,6 +57,47 @@ Guidance
 > * https://arxiv.org/abs/2301.12247 Semantic Guidance
 > * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
 > * https://arxiv.org/abs/2404.07724 Guidance
+
+> [top](#top)
+
+<a name="schedulers"/>
+Schedulers
+
+> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
+> * https://arxiv.org/abs/2010.02502v4 DDIM Implicit Denoising
+> * https://arxiv.org/abs/2102.09672 DDPM optimizing
+> * https://arxiv.org/abs/2105.14080 adaptive SDE
+> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2)
+> * https://arxiv.org/abs/2206.00927 DPM Solver
+> * https://arxiv.org/abs/2211.01095 DPM Solver ++
+> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
+> * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
+> * https://arxiv.org/abs/2302.04867 UniPC Sampler
+
+> [top](#top)
+
+<a name="LLM"/>
+Language-Learning Models
+
+> * https://arxiv.org/abs/1908.04913 ViT-L
+> * https://arxiv.org/abs/1910.10683 T5 Variations
+> * https://arxiv.org/abs/2010.11929 ViT
+> * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
+> * https://arxiv.org/abs/2106.04560 ViT Scaling
+> * https://arxiv.org/abs/2112.10003 CLIPSeg
+> * https://arxiv.org/abs/2205.11487 Photorealistic Language models, Imagen & DrawBench benchmark
+> * https://arxiv.org/abs/2211.06679 ALTCLIP
+> * https://arxiv.org/abs/2403.08857 Evaluating Multi-Modal LLMs
+
+> [top](#top)
+
+<a name="resto"/>
+Image Restoration Models
+
+> * https://arxiv.org/abs/1802.05957 GAN Color Normalization
+> * https://arxiv.org/abs/2107.10833 RealESRGAN
+> * https://arxiv.org/abs/2108.10257 SwinIR
+> * https://arxiv.org/abs/2401.13627 SUPIR
 
 > [top](#top)
 

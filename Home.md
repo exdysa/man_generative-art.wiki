@@ -73,7 +73,6 @@ Schedulers
 > * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
 > * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
 > * https://arxiv.org/abs/2302.04867 UniPC Sampler
-> * https://arxiv.org/abs/2310.04378 LCM
 
 > [top](#top)
 
@@ -115,6 +114,7 @@ Various Optimizations
 > * https://arxiv.org/abs/2303.06555 UniDiffuser
 > * https://arxiv.org/abs/2305.08891 ZSNR Zero signal-to-noise
 > * https://arxiv.org/abs/2309.11497 FreeU
+> * https://arxiv.org/abs/2310.04378 LCM
 > * https://arxiv.org/abs/2311.05556 LCM-LoRA
 > * https://arxiv.org/abs/2311.17137 Intrinsic LoRA
 > * https://arxiv.org/abs/2312.00858v2 DeepCache
@@ -122,12 +122,10 @@ Various Optimizations
 > * https://arxiv.org/abs/2312.12491 StreamDiffusion real time generating and modifying
 > * https://arxiv.org/abs/2405.18407 PCM Phased Consistency
 > * https://arxiv.org/abs/2304.02643 SAM Segment Anything
+> * https://arxiv.org/abs/2406.04314 SPO
+> * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
 > * https://arxiv.org/abs/2404.10177 Corrupted data training
 > * https://arxiv.org/abs/2406.10163 Pd Mesh
-> * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
-> * https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image
-> * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
-
 
 > [top](#top)
 
@@ -153,6 +151,8 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 > * https://arxiv.org/abs/2208.11695 How ImageNet Misrepresents Biodiversity
 > * https://arxiv.org/abs/1912.11945 On the Morality of Artificial Intelligence
 > * https://arxiv.org/search/cs?searchtype=author&query=Luccioni,+A All of this person's work is incredible tbh
+> * https://arxiv.org/abs/2210.05559 CycleDiffusion Image2Image
+> * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
 
 > [top](#top)
 

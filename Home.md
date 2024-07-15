@@ -12,6 +12,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related Interest](#etc)
 
+> - Note that most specifics on Transformers and many other thigs can be found [here](https://huggingface.co/docs/transformers/index)
 ***
 
 <a name="models"/>

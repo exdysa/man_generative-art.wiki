@@ -12,7 +12,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related Interest](#etc)
 
-> - Note that most specifics on Transformers and many other thigs can be found [here](https://huggingface.co/docs/transformers/index)
+> - Alternate reference : [huggingface.co/docs/transformers/index](https://huggingface.co/docs/transformers/index)
 ***
 
 <a name="models"/>
@@ -76,6 +76,7 @@ Schedulers
 > * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
 > * https://arxiv.org/abs/2302.04867 UniPC Sampler
 > * https://arxiv.org/abs/2404.14507 Align Your Steps
+
 > [top](#top)
 
 <a name="LLM"/>
@@ -147,6 +148,7 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 > * https://arxiv.org/abs/2303.13439 Pix2Pix vid gen
 > * https://arxiv.org/abs/2306.07154 InstructPix2Pix
 > * https://arxiv.org/abs/2403.01779 OOTD clothing try on
+> * https://blog.fal.ai/auraflow/
 > * https://blog.segmind.com/segmind-vega-2/
 > * https://stable-diffusion-art.com/samplers/
 > * https://arxiv.org/abs/1812.06162 Model training observations

@@ -63,14 +63,14 @@ Guidance
 <a name="schedulers"/>
 Schedulers
 
-> * https://arxiv.org/abs/2006.11239 DDPM Probabilistic Denoising
-> * https://arxiv.org/abs/2010.02502v4 DDIM Implicit Denoising
+> * https://arxiv.org/abs/2006.11239 DDPM Denoising Diffusion Probabilistic Models
+> * https://arxiv.org/abs/2010.02502v4 DDIM Denoising Diffusion Implicit Models
+> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
 > * https://arxiv.org/abs/2102.09672 DDPM optimizing
 > * https://arxiv.org/abs/2105.14080 adaptive SDE
-> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2)
+> * https://arxiv.org/abs/2206.00364 Euler scheduler (Algorithm 2) / Heun / Karras / DPMa SDE
 > * https://arxiv.org/abs/2206.00927 DPM Solver
 > * https://arxiv.org/abs/2211.01095 DPM Solver ++
-> * https://arxiv.org/abs/2011.13456 SDE Stochastic Differential Equations
 > * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
 > * https://arxiv.org/abs/2302.04867 UniPC Sampler
 
@@ -79,9 +79,8 @@ Schedulers
 <a name="LLM"/>
 Language-Learning Models
 
-> * https://arxiv.org/abs/1908.04913 ViT-L
-> * https://arxiv.org/abs/1910.10683 T5 Variations
-> * https://arxiv.org/abs/2010.11929 ViT
+> * https://arxiv.org/abs/1910.10683 T5 Text-to-Text Transfer Transformer
+> * https://arxiv.org/abs/2010.11929 ViT Vision Transformer
 > * https://arxiv.org/abs/2103.00020 Natural Language Supervision training
 > * https://arxiv.org/abs/2106.04560 ViT Scaling
 > * https://arxiv.org/abs/2112.10003 CLIPSeg
@@ -137,6 +136,7 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 > * https://arxiv.org/abs/1806.02658 Super resolution particulars
 > * https://arxiv.org/abs/1810.12890 Managing dropout on layers using DropBlock]
 > * https://arxiv.org/abs/1811.11718 Convolution Padding VS Zero Padding
+> * https://arxiv.org/abs/1908.04913 Fair face
 > * https://arxiv.org/abs/1910.04867 VTAB benchmark
 > * https://arxiv.org/abs/2105.05233 Comparative study of diffusion and GAN
 > * https://arxiv.org/abs/2303.13439 Pix2Pix vid gen

@@ -34,6 +34,7 @@ Diffusion Models
 > * https://arxiv.org/abs/2405.08748 HunYuan-DiT
 > * https://arxiv.org/abs/2406.18583 Lumina-Next (Next-DiT)
 
+
 > [top](#top)
 
 <a name="attention"/>
@@ -106,6 +107,8 @@ Various Optimizations
 
 > * https://arxiv.org/abs/1711.07837 UnFlow unsupervised training
 > * https://arxiv.org/abs/2207.04316 Patching diffusion models to increase efficiency
+> * https://arxiv.org/abs/2208.01618 Textual Inversion
+> * https://arxiv.org/abs/2208.12242 DreamBooth training
 > * https://arxiv.org/abs/2110.02861 8 bit optimizers with 32 bit performance
 > * https://arxiv.org/abs/2202.00512 Distillation
 > * https://arxiv.org/abs/2302.05442 ViT 22b Scaling
@@ -139,6 +142,7 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 > * https://arxiv.org/abs/1811.11718 Convolution Padding VS Zero Padding
 > * https://arxiv.org/abs/1908.04913 Fair face
 > * https://arxiv.org/abs/1910.04867 VTAB benchmark
+> * https://arxiv.org/abs/2010.14701 Generative Scaling Laws and Relation
 > * https://arxiv.org/abs/2105.05233 Comparative study of diffusion and GAN
 > * https://arxiv.org/abs/2303.13439 Pix2Pix vid gen
 > * https://arxiv.org/abs/2306.07154 InstructPix2Pix

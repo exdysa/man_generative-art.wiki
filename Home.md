@@ -130,6 +130,7 @@ Various Optimizations
 > * https://arxiv.org/abs/2406.09416 Scaling detail w multiple networks and normalization to prevent distortions
 > * https://arxiv.org/abs/2404.10177 Corrupted data training
 > * https://arxiv.org/abs/2406.10163 Pd Mesh
+> * https://arxiv.org/abs/2407.02158 UltraPixel 4k-6k image generation
 
 > [top](#top)
 

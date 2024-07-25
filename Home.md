@@ -21,7 +21,7 @@ Diffusion Models
 > * https://arxiv.org/abs/2112.10752 Latent Diffusion
 > * https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers
 > * https://arxiv.org/abs/2212.09748 DiT
-> * https://arxiv.org/abs/2306.00637 Stable Cascade
+> * https://arxiv.org/abs/2306.00637 Würstchen
 > * https://arxiv.org/abs/2307.01952 SDXL
 > * https://arxiv.org/abs/2310.00426 Pixart-α
 > * https://arxiv.org/abs/2310.16825 CommonCanvas - Diffusion from Collective Commons images

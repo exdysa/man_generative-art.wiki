@@ -4,7 +4,7 @@ AI TEXT TO IMAGE ART : THE TL;DR & NO EXPLANATION REFERENCE . practical guide to
 ```   
 |samplers ranked by 
                     quality/step count/realism/usefulness (OPINION)
-                    speed/convergence (OBJECTIVE vs Euler)
+                    speed/convergence (higher number = longer time) (OBJECTIVE vs Euler) 
 
                 CONVERGENCE     SPEED   QUALITY         STEP    DETAILS TL;DR
 dpm++ 2M        (+converge)             ++q with karras >17               control             

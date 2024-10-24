@@ -1,5 +1,5 @@
 
-arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdysa/man_generative-art/wiki/the-tl;dr-:-a-generative-art-cheat-sheet)
+arxiv linkdump, diagram collection, and [the TL;DR generative art cheatsheet](https://github.com/exdysa/man_generative-art/wiki/the-tl;dr-:-a-generative-art-cheat-sheet)
 <a name="top"/>
 ***
 
@@ -11,6 +11,7 @@ arxiv linkdump and [the TL;DR generative art cheatsheet](https://github.com/exdy
 > - [Image Restoration](#resto)
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related Interest](#etc)
+> - [Diagram Collection](#infographics)
 
 > - Alternate reference : [huggingface.co/docs/transformers/index](https://huggingface.co/docs/transformers/index)
 ***
@@ -166,4 +167,26 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 > * https://arxiv.org/abs/2211.13227 Exemplar Based I2I Inpainting
 
 > [top](#top)
+
+<a name="infographics/">
+Infographics
+
+![gan1](https://github.com/user-attachments/assets/419a318c-647e-4653-a454-732abf7acd47)
+
+![v2-2bacda7c7c47444c61c74066e8a6cc08_r](https://github.com/user-attachments/assets/202fa2a1-e63a-4cf7-a55c-be9e124f7536)
+
+![Untitled--11-](https://github.com/user-attachments/assets/2091d2aa-53bd-4f2d-9549-7fd22f63ee61)
+
+![v2-d5e874db6ca705f1feaad44faf6e46d0_r](https://github.com/user-attachments/assets/75e98cbb-9bb2-41a1-886b-7971d9ee6ed5)
+![1_XmqyKSM3I68GWGJg3V5ZkQ](https://github.com/user-attachments/assets/297c5ec1-036e-4aac-ba2f-adacd850afca)
+
+![wisui4k08rr91](https://github.com/user-attachments/assets/31db3b1b-2508-48d2-acb2-15db40dd6dcd)
+
+![1_lb7Ww2wY0450eMNCHlwVTg](https://github.com/user-attachments/assets/c6d76831-8c94-4de3-8c5d-0af8c2bc9f92)
+
+![1_v_0hELER1CwbScDszrE5yw](https://github.com/user-attachments/assets/40ead002-627c-4ff5-bec7-91cad2527204)
+
+![0_Q9iM4_vhdCYDlTsO](https://github.com/user-attachments/assets/8fb58ffc-3d3e-4ae0-bf36-df8e92e6987c)
+
+![LoRA_table-1](https://github.com/user-attachments/assets/c11fe6a7-0120-4b0a-b7a8-54cb2bcbfea5)
 

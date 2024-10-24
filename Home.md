@@ -40,6 +40,7 @@ Diffusion Models
 
 <a name="attention"/>
 Attention
+
 > * https://arxiv.org/abs/1406.2661 Generative Adversarial Networks
 > * https://arxiv.org/abs/1505.04597 UNet Moodel
 > * https://arxiv.org/abs/1512.03385 ResNet Model

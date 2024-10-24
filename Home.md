@@ -40,13 +40,14 @@ Diffusion Models
 
 <a name="attention"/>
 Attention
-
 > * https://arxiv.org/abs/1406.2661 Generative Adversarial Networks
+> * https://arxiv.org/abs/1505.04597 UNet Moodel
+> * https://arxiv.org/abs/1512.03385 ResNet Model
 > * https://arxiv.org/abs/1706.03762 the Transformer & attention
 > * https://arxiv.org/abs/1711.10485 Attentional GAN
 > * https://arxiv.org/abs/2103.14030 Swin Shifted windows Transformer
 > * https://arxiv.org/abs/2108.01073 SDEdit
-> * https://arxiv.org/abs/2112.05682v2 Self Attention memory efficiency
+> * https://arxiv.org/abs/2112.05682v2 Self Attention Memory Efficiency
 > * https://arxiv.org/abs/2205.14135 Flash Attention
 > * https://arxiv.org/abs/2406.08552 DiTFastAttn: Attention Compression
 

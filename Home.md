@@ -20,6 +20,7 @@ arxiv linkdump, diagram collection, and [the TL;DR generative art cheatsheet](ht
 Diffusion Models
 
 > * https://arxiv.org/abs/2112.10752 Latent Diffusion
+> * https://arxiv.org/abs/2205.11487v1 Imagen
 > * https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers
 > * https://arxiv.org/abs/2212.09748 DiT
 > * https://arxiv.org/abs/2306.00637 Würstchen

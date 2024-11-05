@@ -80,6 +80,7 @@ Schedulers
 > * https://arxiv.org/abs/2211.01095 DPM Solver ++
 > * https://arxiv.org/abs/2202.09778 PNDM Solving Pseudo linear multi-step Numerical Diffusion Models on manifolds
 > * https://arxiv.org/abs/2302.04867 UniPC Sampler
+> * https://arxiv.org/abs/2305.08891 V Prediction with Zero SNR And CFG Rescale
 > * https://arxiv.org/abs/2404.14507 Align Your Steps
 
 > [top](#top)

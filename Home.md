@@ -170,8 +170,9 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 
 > [top](#top)
 
+
 <a name="infographics/">
-Infographics
+LOOK AT THIS GRAPH
 
 ![gan1](https://github.com/user-attachments/assets/419a318c-647e-4653-a454-732abf7acd47)
 

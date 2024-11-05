@@ -63,7 +63,7 @@ Guidance
 > * https://arxiv.org/abs/2210.00939 Self-Attention Guidance
 > * https://arxiv.org/abs/2301.12247 Semantic Guidance
 > * https://arxiv.org/abs/2301.13826 Attend-and-excite Attention Guidance, Generative Semantic Nursing
-> * https://arxiv.org/abs/2404.07724 Guidance
+> * https://arxiv.org/abs/2404.07724 Interval Guidance
 
 > [top](#top)
 

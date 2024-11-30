@@ -52,7 +52,9 @@ Attention
 > * https://arxiv.org/abs/2108.01073 SDEdit
 > * https://arxiv.org/abs/2112.05682v2 Self Attention Memory Efficiency
 > * https://arxiv.org/abs/2205.14135 Flash Attention
+> * https://arxiv.org/abs/2307.08691 Flash Attention 2: Attention Boogaloo
 > * https://arxiv.org/abs/2406.08552 DiTFastAttn: Attention Compression
+> * https://arxiv.org/abs/2407.08608 Flash Attention 3: The Flash Crusade
 > * https://arxiv.org/abs/2411.06558 Region-Aware Generation Diffusion, improved composition
 > [top](#top)
 

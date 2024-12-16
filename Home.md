@@ -178,7 +178,7 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 <a name="infographics/">
 LOOK AT THIS GRAPH
 
-![gan1](https://github.com/user-attachments/assets/419a318c-647e-4653-a454-732abf7acd47)
+![LDM architecture](https://github.com/user-attachments/assets/419a318c-647e-4653-a454-732abf7acd47)
 
 ![v2-2bacda7c7c47444c61c74066e8a6cc08_r](https://github.com/user-attachments/assets/202fa2a1-e63a-4cf7-a55c-be9e124f7536)
 

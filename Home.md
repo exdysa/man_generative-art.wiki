@@ -17,8 +17,9 @@ arxiv linkdump, diagram collection, and [the TL;DR generative art cheatsheet](ht
 ***
 
 <a name="models"/>
-Diffusion Models
+Diffusion Models (& Variational Autoencoders)
 
+> * https://arxiv.org/abs/1312.6114 Variational Autoencoders
 > * https://arxiv.org/abs/2112.10752 Latent Diffusion
 > * https://arxiv.org/abs/2205.11487v1 Imagen
 > * https://arxiv.org/abs/2211.01324 The Ensemble of Expert Denoisers
@@ -88,7 +89,6 @@ Schedulers
 > * https://arxiv.org/abs/2406.03293 Rectified Flow
 
 > [top](#top)
-
 <a name="LLM"/>
 Language-Learning Models
 

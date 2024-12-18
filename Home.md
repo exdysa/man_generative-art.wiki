@@ -174,7 +174,8 @@ older/semi related/non-arxiv/useful and some practical stuff in no particular or
 > [top](#top)
 
 
-<a name="infographics/">
+<a name="infographics"/>
+
 # LOOK AT THIS GRAPH
 
 ![gan1](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/latent-diffusion-arch.png)

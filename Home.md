@@ -104,6 +104,7 @@ Language-Learning Models
 
 <a name="resto"/>
 Image Restoration Models
+
 > * https://arxiv.org/abs/1802.05957 GAN Color Normalization
 > * https://arxiv.org/abs/2107.10833 RealESRGAN
 > * https://arxiv.org/abs/2108.10257 SwinIR

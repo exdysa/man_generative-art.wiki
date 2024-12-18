@@ -13,7 +13,6 @@ arxiv linkdump, diagram collection, and [the TL;DR generative art cheatsheet](ht
 > - [Older and Semi-related Interest](#etc)
 > - [Diagram Collection](#infographics)
 
-> - Alternate reference : [huggingface.co/docs/transformers/index](https://huggingface.co/docs/transformers/index)
 ***
 
 <a name="models"/>
@@ -105,8 +104,6 @@ Language-Learning Models
 
 <a name="resto"/>
 Image Restoration Models
-> * https://arxiv.org/abs/1710.07035 GAN Models Overview
-> * https://github.com/hindupuravinash/the-gan-zoo A very thorough GAN paper collection
 > * https://arxiv.org/abs/1802.05957 GAN Color Normalization
 > * https://arxiv.org/abs/2107.10833 RealESRGAN
 > * https://arxiv.org/abs/2108.10257 SwinIR

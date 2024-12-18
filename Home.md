@@ -8,7 +8,7 @@ arxiv linkdump, diagram collection, and [the TL;DR generative art cheatsheet](ht
 > - [Guidance](#guidance)
 > - [Schedulers/Solvers](#schedulers)
 > - [Language-Learning Models](#llm)
-> - [Image Restoration](#resto)
+> - [Image Restoration & Super Resolution](#resto)
 > - [Various Efficiency Optimizations](#opt)
 > - [Older and Semi-related Interest](#etc)
 > - [Diagram Collection](#infographics)
@@ -105,7 +105,7 @@ Language-Learning Models
 
 <a name="resto"/>
 Image Restoration Models
-
+> * https://arxiv.org/abs/1710.07035 GAN Models Overview
 > * https://arxiv.org/abs/1802.05957 GAN Color Normalization
 > * https://arxiv.org/abs/2107.10833 RealESRGAN
 > * https://arxiv.org/abs/2108.10257 SwinIR

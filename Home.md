@@ -1,6 +1,5 @@
 # LOOK AT THIS GRAPH
 
-![gan1](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/latent-diffusion-arch.png)
 
 ![v2-2bacda7c7c47444c61c74066e8a6cc08_r](https://github.com/user-attachments/assets/202fa2a1-e63a-4cf7-a55c-be9e124f7536)
 
@@ -26,3 +25,5 @@
 <img width="515" height="305" alt="6e8f935a" src="https://github.com/user-attachments/assets/20a45a93-81b1-4a36-8bc3-219f417f7a9c" />
 
 [safetensors-format.pdf](https://github.com/user-attachments/files/24386300/safetensors-format.pdf)
+
+![gan1](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/latent-diffusion-arch.png)

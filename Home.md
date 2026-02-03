@@ -8,6 +8,8 @@
 ![v2-d5e874db6ca705f1feaad44faf6e46d0_r](https://github.com/user-attachments/assets/75e98cbb-9bb2-41a1-886b-7971d9ee6ed5)
 ![1_XmqyKSM3I68GWGJg3V5ZkQ](https://github.com/user-attachments/assets/297c5ec1-036e-4aac-ba2f-adacd850afca)
 
+<img width="1200" height="600" alt="1_WTe5olMSFC-T6No0Y_gKWg" src="https://github.com/user-attachments/assets/d9a342a5-4fd1-4595-b720-34bbcc4a2258" />
+![gan1](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/latent-diffusion-arch.png)
 ![wisui4k08rr91](https://github.com/user-attachments/assets/31db3b1b-2508-48d2-acb2-15db40dd6dcd)
 
 ![1_lb7Ww2wY0450eMNCHlwVTg](https://github.com/user-attachments/assets/c6d76831-8c94-4de3-8c5d-0af8c2bc9f92)
@@ -26,4 +28,4 @@
 
 [safetensors-format.pdf](https://github.com/user-attachments/files/24386300/safetensors-format.pdf)
 
-![gan1](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/latent-diffusion-arch.png)
+
